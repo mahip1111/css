@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS media query</title>
+    <style>
+        body {
+            background-color: red;
+        }
+
+        /* SYNTAX OF MEDIA QUERY IS:-
+         @media not|only mediatype and (expressions) {
+            CSS-Code;
+        } */
+         /* 'not' means ki ise datatype par nhi show karna
+         'only' means ki ise datatype par show karna hai.  */
+
+        @media screen and (orientation: portrait) {     /*here by default only le lo*/
+            body{
+                border: 7px solid black;
+            }
+            /* instead of screen you can also use all= all for all datype, print= for printers, screen= means all media type,  */
+            /* You acn also use landsacpe here (portarait means when height > widhth) */
+        }
+
+        @media only screen and (max-width: 455px){
+            /* agr width 455px se kam huyi toh ye css apply ho jayegi. */
+            body{
+                background-color: blue;
+            }
+            .boxes{
+                flex-direction: column;
+            }
+            /* jaise hi 455px se kam hoga toh flex-direction oloum hoga matlab abh boxes vertically show honga. */
+        }
+
+        .boxes{
+            display: flex;
+        }
+
+        .box{
+            width: 344px;
+            height: 344px;
+            background-color: steelblue;
+            padding: 3px;
+            margin: 3px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div>
+        Hey I am a red body guy!
+    </div>
+
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

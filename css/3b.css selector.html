@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some more on selectors</title>
+    <style>
+        p:first-child {
+            background-color: rgb(9, 95, 95);
+        }
+        /* abh yahan kya hoga ki jahan jahan <p> apna parent ka first child hoga wahan wahan ye style add ho jayega */
+
+        div p {
+            color: rgb(233, 233, 244);
+            background-color: rgb(88, 6, 6);
+        }
+        /* NOTE:-p:first-child dominate over (div p) chaheye p:first-child uska upar ho ya niche*/
+
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <p>I am fine </p>
+        <p>How are you guys</p>
+    </main>
+
+    <div>
+        <p>Hello everyone </p>
+        <p>How are you</p>
+    </div>
+
+    <article>
+        <p>hi</p>
+        <p>hlo</p>
+    </article>
+
+    <div>
+        <article> 
+            <p>HELLO</p>
+            <p>MAHIP</p>
+        </article>
+    </div>
+
+</body>
+
+</html>

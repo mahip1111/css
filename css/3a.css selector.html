@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element Selector  */
+        span {
+            color: rgb(13, 129, 91);
+        }
+        /* yahan kya hoga ki abh aap jitnabhi span likhoga un sab ma ye style aa jayega */
+
+        /* Class Selector  */
+        .red {
+            background-color: red;
+        }
+        /* abh yahan kya hoga ki sabhi red class wala elemnts ma ya style add ho jayega */
+
+        /* Id Selector */
+        #green {
+            background-color: green;
+        }
+        /* abh yahan kya hoga ki sabhi green ID  wali IDs ma ya style add ho jayega */
+
+        /* Child Selectors  */
+        div>p {
+            color: rgb(152, 152, 199);
+            background-color: brown;
+        }
+        /* abh yahan kya hoga ki div ka jitna bhi <p> child hoga un sabpar ya style add ho jayega */
+
+        /* Descendant Selector  */
+        div p {
+            color: rgb(233, 233, 244);
+            background-color: rgb(20, 2, 2);
+        }
+        /* abh yahan kya hoga ki div ka child ya child ka child ya uska bhi child and so on ma bhi agar <p> tag hoga toh ya style add ho jayega  matlab <p> kuch bhi karke <div> ka descendent hona chahiye.
+                
+        NOTE:-Also agr iske badh kisi aur tag ka ander apna <p> tag ka use kiya then in that case also (div p) ka style add ho jayega. Par ye chiz (div>p) nahi akr sakta. */
+
+        /* NOTE:- (div p) and(div > p) both dominates over the class of a tag */
+
+        /* NOTE:- agar (div > p) (div p) ka upar hoga then in that case div ka jitna bhi <p> child honga un sab ka color (div p) tag ka karan ayega.  Aur agara (div p) (div > p) ka upar hoga in that case div ka jitna bhi <p> child honga un sab ka color (div >p) tag se ayega  */
+
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+         /* abh yahan kya hoga ki sara elements par ya style add ho jayega */
+         
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <p>I am first</p>
+        <p>I am second</p>
+    </main>
+
+    <div class="red">
+        <p>this is maheep</p>
+        <p>this is paarth</p>
+    </div>
+
+    <div class="red">I am a div</div>
+
+    <div>
+        <article>
+            <p>I am a para inside div</p>
+        </article>
+    </div>
+    <!-- div ka child ha article and article ka child ha para therefore yahan par Descendant Selector ka use hoga.  -->
+
+    <div id="green"> I am another div </div>
+
+    <div><span>hello how are you</span></div>
+
+    <div><span>how are you</span></div>
+
+<article>
+    <p>kya hal bahi ke</p>
+    <p>badhiya bahi</p>
+</article>
+<!-- it will be in the simple format. -->
+
+</body>
+
+</html>

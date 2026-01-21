@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display Property</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            border: 2px solid blue;
+            /* display: inline; */
+            display: inline-block;
+            width: 344px;
+            padding:45px;
+            margin: 34px; 
+            /* display: none */
+        }
+        /* display inline se kya hoga ki jis jis tag ma box class ka use hoga wo inline elemnt 
+        ban jayega chahya wo pehla se inline ho ya block ho.  */
+        /* Here we use dispaly: inline-block because display: inline se apko top par na 
+        toh padding aur na hi top par margin aur na hi width mil raha tha therefore we use 
+        display; inline-block.  You can see this practiclyy by implementing it. */
+
+        /* Display none se kya hota ha ki apki us class ka banda along with all its borders
+        and other properties ka sath hide ho jata hai */
+
+        /* .box1{  */
+            /* display: none; */
+            /* visibility: hidden; */
+         /* } */
+
+        /* Display: none se wo pura taxt box use jagha ka sath gumm ho jata hai and wo jagha 
+        next text box acquire kar leta hai but visibility: hidden se wo text wagar toh sab hut 
+        jata hai but uski jagha utni ki utni khali hokar wahi rehto jati hai.  */
+    </style>
+</head>
+
+<body>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/CSS/display  through this link you can 
+     learn more display declarations -->
+
+    <div class="box box1">
+        I am a box
+    </div>
+    <div class="box">also a nice box</div>
+
+    <span>I am a good</span>
+    <span>boy</span>
+</body>
+
+</html>

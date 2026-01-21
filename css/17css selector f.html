@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+        /* pseudo elements. */
+        .boxes::before {
+            content: "Harry is good";
+            color: blue;
+        }
+        /* ::before is a pseudo-element.
+        It creates a virtual element before the content of .boxes.
+        It doesn’t exist in the HTML code, but it will rendered in the browser.
+        So, before all the children inside .boxes, the text “Harry is good” will appear in blue. */
+
+        .boxes::after {
+            content: "Sigma course is also good";
+            color: red;
+        }
+        /* it will create the virtual element after the content of .boxes. */
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">I am first box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">hello</div>
+    </div>
+</body>
+
+</html>

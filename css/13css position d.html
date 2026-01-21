@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .parent{
+            margin: 22px;
+            padding: 22px;
+            height: 200px;
+            width: 95vw ;
+            border: 3px solid blueviolet;
+        }
+        .box{
+            margin: 5px;
+            padding: 5px;
+            height: 35px;
+            width: 90vw;
+            border: 2px solid darkolivegreen;
+        }
+        
+        .box1{
+            position: absolute;
+            top: 0px;
+            background-color: hotpink;
+        }
+
+        /* position absolute nearest position ancestor ke kareb laghta hai. */
+
+        /* Here box1 ka kareb parent hai then body hai and then head hai par inme semkisi ke pas bhi position class hai hi nhi therefore at the end ye html lang en ka relative absolute ho jayega */
+
+        .box3{
+            background-color: khaki;
+        }
+
+        .box4{
+            background-color: aqua;
+        }
+
+        </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box box1">HELLO</div>
+        <div class="box box3">I AM FINE</div>
+        <div class="box box4"> hOW are you</div>
+    </div>
+</body>ṇ
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .box {
+            width: 900px;
+            height: 15vh;
+            border: 2px solid black;
+            /* overflow: auto; */
+            /* overflow: hidden; */
+            /* overflow: scroll ; */
+            /* overflow: auto hidden;  */
+            /* white-space: nowrap; */
+            /* text-overflow: ellipsis;  */
+            /* overflow-x: auto; */
+            /* overflow-y: hidden; */
+            overflow: hidden scroll
+        }
+
+        /* Jab aap overflow declarations ka use nahi karta tabh kya hota hai ki apka content particular borders ka bahr 
+        aa jata hai jo ki bilkul bhi acha nhi lagta hai therfore to avoid these things we use overflow properties. */
+
+        /* (Overflow scroll) se kya hoga ki apka content particular box me aa jayega jiski particular width and height aa 
+        jayegi and jo extra content hoga usko aap scoller ko madad se dekh sakt ho. */
+
+        /* (Overflow auto) same overfow scroll ki tarah ha but in this case apko  */
+
+        /* (White-space: nowrap) se kya hota hai ki apka text, box ka andar sara horizontally aa jata hai and apko 
+        fir horizontally scroll kar ka dekhna padta hai. you can feel it by implementing it. */
+
+        /* (text-overflow ellipse) se kya hota hai ki extra text sirf dots ban jata hai aur aga ka text puri tarah se hat jata 
+        hai  */
+
+        /* (Overflow hidden) se kya hota hai ki apka jitna text us particular boundaries ma aa sakta tha bas utna hi
+        dikhta hai koi overflow ya scrool bar ise case ma nhai ayegi*/
+
+        /* Aap overflow ki properties ko x aur y axis ma alag alag kar ke bhi lga sakt ho. */
+
+        /* overflow-x: hidden, overflow-y: scroll; isse kya hoga ki x ma jitna text aa sakta tha utna hi ayega and y ma scroll kar ke dekh lauga. BUT 
+        agr aap  overflow-x: scroll, overflow-y: hidden; iss case ma kya hoga ki overflow hidden ki tarh kaam karega kyunki muja lagta hai ki scroler
+         sirf y axis par abhi tak chala sare jo mana dectators overflow ka use karke deha nuja lagta hai x axis ma na scoller aur na hi auto chalta hai */
+
+        /* overflow-x: hidden, overflow-y: scroll;  = overflow: hidden scroll
+         similarly,
+         overflow-x: hidden, overflow-y: auto;  = overflow: hidden auto */
+
+        /* I think x axis ma overflow humesha hiddden hi rahta hai */
+
+        /* scroller sirf y-axis ma sahi se kam karta hai x mai sahi se kam nhi kar rha abji tak jo mana dekha hai  */
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Necessitatibus, nemo incidunt temporibus excepturi
+            harum est nisi laudantium, minus sed quos aut numquam, earum voluptatem debitis minima ut. Aut maxime
+            eveniet numquam tenetur aliquid, nobis culpa? Cupiditate ex repellat eveniet cumque modi repudiandae
+            incidunt soluta iure. Ipsam, laborum explicabo deleniti iusto nulla nesciunt unde corporis asperiores. Velit
+            saepe vel ad, possimus suscipit iste dignissimos similique sit culpa dolore mollitia sint ipsum fugit minus
+            nam numquam quibusdam temporibus earum fuga accusantium. Consequatur sequi accusantium rem itaque ipsa minus
+            deserunt delectus? Accusantium tempora libero velit mollitia alias dolore, corporis laborum accusamus et
+            deleniti iusto numquam possimus dignissimos quis illo vitae eum ea voluptatum dolor magni? Quasi iste non,
+            placeat soluta itaque facilis. Inventore quaerat impedit facilis assumenda porro a, laudantium mollitia
+            aliquam nesciunt consequatur ut iure sunt similique modi qui in numquam necessitatibus quis minima,
+            excepturi nobis esse temporibus autem magni? Similique, aut laboriosam quia voluptatem quis quam suscipit
+            architecto fuga rem omnis non doloribus libero officia minima id ratione veritatis error dignissimos
+            provident placeat possimus? Architecto a nostrum voluptas, debitis distinctio expedita. Nobis enim minus
+            iste ipsum maiores debitis eius, id repudiandae vitae modi placeat fugit voluptatum, distinctio qui animi
+            vel. Fugiat.</p>
+    </div>
+</body>
+
+</html>

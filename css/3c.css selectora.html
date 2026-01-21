@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo selector</title>
+    <style>
+
+        /* Pseudo Selector  */
+        /* These are the selectors used to give additional touch to the anchor tag. */
+        
+a:visited{
+    color: rgb(114, 20, 207)
+}
+ /* abh yahan kya hoga ki agr tumna anchor tag ka link visit kar liya than anchor tag ka text ka color ma ya style add ho jayega */
+
+a:link {
+    color: green;
+}
+ /* abh yahan kya hoga ki anchor tag me aap koi bhi link daloge uske text me ya style add ho jayega */
+
+a:active{
+    background-color: red;
+}
+ /* abh yahan kya hoga ki jab aap link par touch karoge tab ya style add ho jayega 
+ But agr apna a.hover style active rakha ha us case ma ye selector work nahi karta hai */
+
+a:hover{
+    background-color: yellow;
+}
+ /* abh yahan kya hoga ki jab aap link wala taxt par cursor lekar jaoge ya us par click karoge tab ya style add ho jayega */
+
+/* hover sirf mouse dikhana par color show kpar deta hai par but active sirf click karne oar hi color show karta hai. */
+
+    </style>
+</head>
+<body>
+
+    <div>
+    <a target="_blank" href="https://www.google.com">Go to Google</a>
+    <div>
+        
+    </div>
+    <a href="https://www.facebook2.com">Go to facebook</a>
+    </div>
+
+    
+</body>
+</html>

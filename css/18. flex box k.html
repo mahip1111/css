@@ -1,0 +1,56 @@
+<!-- Flex shrink ko ek bar vapas detail ma padho by chatgpt and video 38. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flex shrink</title>
+    <style>
+        .container {
+            display: flex;
+            width: 300px;
+            border: 2px solid black;
+        }
+
+        .box {
+            width: 150px;
+            height: 50px;
+            border: 1px solid red;
+            text-align: center;
+            line-height: 50px;
+        }
+
+        .box1 {
+            flex-shrink: 1;
+            background-color: lightblue;
+        }
+
+        .box2 {
+            flex-shrink: 2;
+            background-color: lightgreen;
+        }
+
+        .box3 {
+            flex-shrink: 0;
+            background-color: lightcoral;
+        }
+
+        /* apko flex wrap hatana hoga to see the flex shrink working in this case. */
+    </style>
+</head>
+
+<body>
+
+    <main>
+       <div class="container">
+  <div class="box box1">Box 1</div>
+  <div class="box box2">Box 2</div>
+  <div class="box box3">Box 3</div>
+</div>
+
+    </main>
+
+</body>
+
+</html>

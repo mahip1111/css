@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+
+        ::selection {
+            background-color: black;
+            color: aqua;
+        }
+        /* isse kya hoga ki aap jab site par jakar text ko select karoge then ye sab properties tab lagta hua dikhengi. */
+
+        .box::first-letter {
+            color: peru;
+            font-size: 45px;
+        }
+        /* this will make changes to all the first letter of the box class. */
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">I am first box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">hello</div>
+    </div>
+</body>
+
+</html>

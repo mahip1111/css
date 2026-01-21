@@ -1,0 +1,80 @@
+<!-- Variables in css -->
+ <!-- 1:- Global variable 
+  2:- Local variable -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Variables</title>
+    <style>
+
+        :root{
+            --color: rgb(255, 0, 247);
+            --seccolor: rgb(231, 164, 246); 
+            --defpad: 23px;
+            --defop: 0.4;
+        }
+        
+        :root{
+            --primarycolor: blue;
+            --seccolor: grey;
+        }
+        /* :root is used to declare the global variable and iske andar jitna bhi honga wo sabhi global variable khelayenga. */
+        /* --color= color,  --seccolor= secondary color, --defpad= default padding, defop= default opacity.  */
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+       .nav{
+            background-color: var(--color);
+        }
+
+        ul{
+            display: flex;
+        }
+        /* Display flex ko aap abhi ke liye aise samj lo ki jahan par content niche gir raha hoga isko lgana se wo ek line ma aa jayega  */
+
+        ul li{
+            opacity: var(--defop);
+            list-style: none;
+            padding: var(--defpad);
+            border: 2px solid var(--seccolor);
+        }
+        /* list style none se bullets nahi ayengi. */
+
+        ul li:first-child{
+            --color: rgb(202, 218, 22);
+            background-color: var(--color, blue);
+        }
+        /*  background-color: var(--color, blue); here we do so ki agr usko --color name ka variable nhi mila toh wo use karega blue color. */
+
+        /* --color is a local variable here remember local variable is prioritized in comparison to the global variable in the class when used. (Similar concept as in c.) */
+
+        .container{
+            background-color: var(--seccolor);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About </li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    
+
+    <div class="container">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse assumenda qui ad dolorem consequuntur facilis aliquam. Unde sapiente ipsam quaerat, at debitis nesciunt, totam nulla quae ad ipsum veniam sed eligendi rem deserunt quos maiores modi. Illo eaque expedita natus iusto nostrum dolorem quos est.
+    </div>
+</body>
+</html>
+
+<!-- Q:- Why use variables?
+ANS:- 1.) TO Makes your CSS easier to maintain.
+2.) Change a single variable and it updates everywhere. -->

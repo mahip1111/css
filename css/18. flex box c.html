@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex container properties</title>
+    <style>
+        .container{
+            border: 2px solid blueviolet;
+            display: flex;
+            flex-direction: column;
+            /* by default jo flex direction ha wo ha row(means left to right) means agr aap flex direction nahin likhoga than boxes automatically row ko along allign ho jayenga. */
+        }
+        /* Options available in flex direction are:- 
+        row → items placed left to right (default).
+        row-reverse → items placed right to left.
+        column → items placed top to bottom.
+        column-reverse → items placed bottom to top. */
+
+        .items{
+        height: 12px;
+        width: 12px;
+        border: 2px solid black;
+        margin: 4px;
+        background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+        </div>
+    </main>
+    
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        /* By default position static hi hoti hai box ki aur position static ma z index aur top left jaise effect nhi chala sakte use class me therefore to use these things we need to change the position type. */
+
+        /* Also by default position static hona ka karan pehla ek box fir next and ise tarh se ayega */
+        /* Position static by default hai apko yeh likhna ki jarurt nhi hai but likh sakte ho by choice. */
+        .box{
+        height: 123px;
+        position: static;
+        width: 60vw;
+        margin: 5px;
+        padding: 4px;
+        border: 2px solid red;
+    }
+
+    .box1{
+        background-color: maroon;
+    }
+
+    .box2{
+        background-color: grey;
+    }
+
+    .box3{
+        background-color: turquoise;
+    }
+
+    .box4{
+        background-color: khaki;
+    }
+
+    </style>
+</head>
+<body>
+
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+    
+</body>
+</html>

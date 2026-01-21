@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border: 2px solid green ;
+        }
+
+        .p, .box, .boxes, [data-color="primary"]{      /*this is called as the grouping of the css selectors.*/
+            padding-top: 45px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+        <div class="boxes">
+        <div data-color="primary" class="box">I am first box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        </div>
+    
+</body>
+</html>

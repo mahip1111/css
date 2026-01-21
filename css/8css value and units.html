@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS sizing CSS_Values_and_Units</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 50px;
+        }
+        /* basically ye kya kar raha hai ki by default text ka font size html ma 50px fix kar rha hai.
+        Therefore apna jahan  kahin apar bhi font size nhi diya hoga wahan wahn ye font size apply ho jayega. */
+
+        /* px is 1/96 of a inch */
+
+        /* vw=view port  use karne se hota ya ha ki aapka text along with the borders apna aap ko device ki screen ke sath change kar leta hai taki text dekhna ma sahi lga aur text dekhna ma problem na ho.
+        1vw = viewport (browser window) ki width ka 1% */
+
+        .box {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 2048px; */
+            width: 80vw;
+            height: 10vh;
+            margin: auto;
+            background-color: aquamarine;
+            font-size: 20px;
+        }
+        /* margin: auto; ka matlab hota hai → browser automatically margin calculate karega taaki element apne container ke andar center align ho jaye */
+
+        /* 10vh means height of this box class will be 10 percenet of the view port(means dikhne wali screen ka 10%) */
+
+        /* margin: auto  se kya hota ha ki aap ka text ka borders centre ma aa jata hai
+        and both side se equal space chodta hai and it is valid for block elements only. */
+
+        /* Aap online elements par na toh margin auto lga sakta ho aur na hi width wagara 
+        lga sakta ho */
+
+        .container {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 2048px; */
+            width: 80vw;
+            /* height: 80vh; */
+            min-height: 80vh;
+            margin: 23px auto;
+            font-size: 14px;
+            background-color: aquamarine;
+        }
+
+        /* margin: 23px auto means ki upar niche se 23px ka borders par gap dikhega and left right se auto hoga  */
+        /* agr aap margin: auto likhta ho then by default wo apna tarike se gap chodega  */
+        /* aur agr aap margin: 23px 46px chodte ho then aapko upar niche se 23px ka gap dikhega and left right se 46px ka. You can experience all this by running them */
+
+        /* Difference btw height and min-height.
+    height: fixes the element height (content may overflow if it’s larger).
+    min-height: sets a lower limit → the element can expand if needed. */
+
+    </style>
+</head>
+
+<body>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Values_and_Units           you cann go here and can explore about the css units and values.-->    
+    <div class="box">
+        This is a div box
+    </div>
+
+    <span class="box">
+        This is span box
+    </span>
+
+
+    <div class="container">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum nihil ut veritatis, quam minima sint facere mollitia natus corrupti debitis quisquam enim nostrum!</p>
+    <div>
+</body>
+
+</html>
+
+<!-- Q:- can you tell me why this span box text right ma aa rha ha i instead of centre -->
+ <!-- ANS:- div ek block-level element hai → by default poori line occupy karta hai → uspe margin: auto kaam karega aur element horizontally center ho jayega.
+
+span ek inline element hai → inline elements pe margin: auto aur width/height apply nahi hote.
+
+isiliye tumhara span box block element ki tarah center nahi ho raha, balki inline hi behave kar raha hai, aur text uske andar left se start ho raha hai. -->

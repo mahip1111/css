@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Boxmodel</title>
+    <style>
+        /* NOTE:-css ka andar har ek html tag box ki tarah hi hota hai */
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            background-color: aqua;
+        }
+
+        .box1 {
+            color: rgb(74, 74, 2);
+            padding: 10px;
+            margin: 35px;
+            border: 2px solid blue;
+            height: 100px;
+            box-sizing: border-box;
+        }
+
+        /* box-sizing: border-box se kya hoga ki height= content height + two side padding + two side border 
+        and similarly for width if you add it */
+
+        .box2 {
+            color: red;
+            padding: 10px;
+            margin: 45px;
+            border: 2px solid black;
+            height: 200px;
+            box-sizing: border-box;
+        }
+        /* box-sizing: border-box; → Iska matlab height/width calculation content + padding + border = height/width given */
+        /* if you dont add border box then in that case sirf content ki heght hi total height hogi that is 200px in this case. */
+
+    </style>
+</head>
+
+<body>
+    <div class="box box1">I am a box</div>
+    <!-- Here we give more than one class to the div tag -->
+    <!-- REMWMBER we cannot give more than one id's to and tag -->
+
+    <div class="box box2">I am another box</div>
+
+    <!-- The total width and height of the element is calculated with the formula: -->
+    <!-- Total Width = Width + Left Padding + Right Padding + Left Border + Right Border + Left Margin + Right Margin -->
+    <!-- Total Height = Height + Top Padding + Bottom Padding + Top Border + Bottom Border + Top Margin + Bottom Margin -->
+
+</body>
+
+</html>

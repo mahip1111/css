@@ -1,0 +1,71 @@
+<!-- Agr ye samaj na aya code the refer to 19th lec of sigma series. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonts</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&family=Poppins:wght@300&display=swap');
+        /* Imports Google Fonts → Baloo Bhai 2 and Poppins. */
+
+        h1 {
+            font-family: 'Poppins', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+        }
+        /* All <h1> headings will use the Poppins font.    
+        If Poppins is not available, it falls back to Lucida Sans, Geneva, Verdana, etc. (called font fallback system). */
+
+        p {
+            /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+            font-family: 'Baloo Bhai 2', sans-serif;
+            font-size: 20px;
+            font-style:italic;
+            font-weight: bold;
+            /*font weight:-this will bold the text. */
+            /* font-weight: normal;   /* default */ 
+
+        }
+
+        h2 {
+            text-align: center;
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-color: blue;
+            text-decoration-style: dotted;
+            text-decoration-thickness: 7px;
+            text-indent: 100px;
+            /* text-indent:-This will push the first line of every paragraph 100px to the right. */
+        }
+
+        .lorem {
+            border: 2px solid red;
+            width: auto;
+            height: auto;
+            word-break: break-all;
+            /* word break : break all:- se kya ho rha ha ki text fit hota hai box ka andar in the way ki text box sa bahar na jaye par puri tarah se fit bhi ho jaye you call know it by simply running it. */
+            overflow: hidden;
+            text-overflow: ellipsis;
+            /* overflow: hidden;→ Hides anything that goes outside the 400px width.
+
+            text-overflow: ellipsis;→ Works only with overflow: hidden and white-space: nowrap;.
+            → Replaces the hidden text with … (three dots). */
+
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <!-- https://codepen.io/web-dot-dev/pen/yLojraG -->
+        <h1>Fonts</h1>
+        <h2>about Fonts</h2>
+        <p>This is a video on fonts</p>
+        <p class="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos sequi accusamus quas itaque
+            molestias dolorem quisquam quod, adipisci maxime dolore, mollitia illo officia deserunt voluptatem iure qui.
+            Fugit aliquam possimus aperiam commodi eum amet veniam at vel. Necessitatibus asperiores eos amet laborum
+            dolor, ipsum porro!</p>
+    </div>
+</body>
+
+</html>

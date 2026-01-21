@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Lists</title>
+    <style>
+        nav ul li{
+            list-style: devanagari;
+            list-style-type: armenian;
+            background-color: yellow;
+            border: 2px solid black;
+            list-style-position: inside;
+            border-radius: 5px;
+            margin: 40px;
+            padding: 7px;
+            box-shadow: 5px 10px 7px 9px #62a904;
+        }
+
+        /* list-style-type → Only changes the marker shape/numbering.
+        list-style → Shorthand that can set type, position, and even use an image for bullets. */
+        
+        /* list ki display property list-item hoti ha means isme ek marker hota hai and 
+        ek item hoti ha */
+
+        /* list-style help us to change the marker of the list item
+        if you use list-style: none then in that case apka marker hi gum ho jayega  */
+
+        /* NOTE:- Aap jo bhi ye background aur border lgaga wo sirf item par hi lgaga na ki marker par to take this effect on both the marker and item dono par to do so we need to take the help of list-style-position: inside  */
+
+        /* agr list style upar hoga toh list style se marker ka style pta chalega aur agr
+        list style type upar hoga then in that case list style type se marker ka
+        style decide hoga. */
+
+        /* aap marker ko emoji ya video bhi rakh sakta ho par apko wo sikhna hoga video no.25 
+        se. */
+ 
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .boxes {
+            border: 3px solid rgb(24, 211, 89);
+            color: black;
+        }
+        
+        .boxes *{
+            color: blue;
+            border: 2px solid rgb(223, 19, 19);
+        }
+        /* color will be black if you comment out the blue color in the .boxes * class. */
+
+        /* in case of color (.boxes *) ka karan jo color ayega wo proritize hoga instead of (.boxes) */
+
+        /* isse kya hoga ki boxes ka andhar ke sare elements par ye properties lag jeyengi bcz you use * here */
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div>hey my name is mahip</div>
+        <div>hello harry</div>
+        <div>why are youlate?</div>
+    </div>
+    
+</body>
+</html>

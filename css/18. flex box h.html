@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex container properties</title>
+    <style>
+        .container{
+            border: 2px solid blueviolet;
+            display: flex;
+            height: 40vh;
+            justify-content: center;
+            align-items: center ;
+            align-content: center;
+            flex-flow: row wrap ;
+            /* Short way to use the flex direction and flex wrap */
+            
+            /* row-gap: 40px;
+            column-gap: 30px; */
+            gap: 8px;  /* add 8px gap btw the items.*/
+            /* The gap property is used to create space between flex items inside a flex container, without using margins.
+            Earlier, developers had to manually add margin to items and adjust them carefully. But with gap, spacing becomes cleaner and easier. */
+        }
+        /* Types of Gap:
+        gap → shorthand for both row and column gap.
+        row-gap → vertical spacing between rows (if flex-wrap: wrap is used).
+        column-gap → horizontal spacing between items. */
+
+        /* Key Points of gap property:-
+        Works in Flexbox, CSS Grid, and multi-column layouts.
+        Easier than margins because it avoids issues like “double spacing” at container edges.
+        Supported in all modern browsers. */
+
+        /* if you want row and coloumn gap to add seperately then use it differet different but if they are same then simply use gap. */
+
+        /* if you donot use gap here then ye sab chipka hua ayenga. */
+
+        /* Best short way to use the gap is:- 
+        gap: 1px 50px;   here:- row-gap = 1px, column-gap = 50px */
+
+        .items{
+        height: 12px;
+        width: 12px;
+        border: 2px solid black;
+        /* margin: 4px; */
+        background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+        </div>
+    </main>
+    
+</body>
+</html>

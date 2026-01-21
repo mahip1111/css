@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border: 2px solid green ;
+        }
+
+        [data-color="primary"]{      /*this is for id selector.*/
+            padding-top: 45px;
+            margin-top: 40px;
+        }
+        /*here due to this first box will take the padding of 45px from the top of its border and if you only use the margin and not padding then border chipka rahega and margin lgaega top of the page se, */
+
+    </style>
+</head>
+<body>
+        <div class="boxes">
+        <div data-color="primary" class="box">I am first box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        </div>
+    
+</body>
+</html>

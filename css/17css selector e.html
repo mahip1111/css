@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+        .box:nth-child(odd){
+            background-color: blue;
+        }
+
+        .box:nth-last-child(2){
+            background-color: red;
+        }
+        /* here in this case of tie 2nd class is preffered over the 1st class. bcz tie ma jo niche hoti ha class uske karan color ata ha. */
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">I am first box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">Hey I am a box</div>
+        <div class="box">hello</div>
+    </div>
+</body>
+
+</html>

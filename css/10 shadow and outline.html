@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow and outline</title>
+    <style>
+
+        .box {
+            border: 2px solid black;
+            padding: 34px;
+            margin: 60px;
+            display: inline-block;
+            box-shadow: 10px 10px 70px 10px #70a711;
+        }
+
+        /* box-shadow is a popular CSS property that enables designers to add shadow effects around an element's frame. It can be used to give any element, be it a div, image, orbutton, a 3Dfeel or to emphasize on hover. */
+
+        /* THE format of box-shadow tag is like:- */
+        /* box-shadow: h-offset v-offset blur spread color inset;
+
+        h-offset and v-offset: Determines the shadow's horizontal and vertical position.
+        blur: The larger the value, the blurrier the shadow.
+        spread: Expands or shrinks the shadow size.
+        color: Defines the shadow color.
+        inset: Makes the shadow inner.*/
+
+        .text-element {
+            /* text-shadow: 10px 5px 3px #a1720c; */
+            text-shadow: -4px 1px 18px #3a08e7;
+            border: 2px darkgreen;
+            margin: 100px;
+            padding: 40px;
+            /* box-shadow: 10px 30px 20px 15px #707070; */
+            box-shadow: inset 20px -3px 15px 5px #70a711;
+            color: blue;
+            outline: 10px solid maroon;
+            outline-offset: 8px;
+            border-radius: 5px;
+        }
+
+        /* text-shadow is utilized to give shadows specifically to the text. It can elevate the readability of the text or give it an elegant appearance.
+
+        The Syntax for Text-Shadows is as follows:
+        text-shadow: h-offset v-offset blur color; */
+
+        /* An outline is a line that is drawn around elements, outside the borders, to make the element "stand out". It is not the part of the box model.
+
+        The Syntax for Outlines is as follows:
+        outline: width style color;
+
+        width: Sets the outline width.
+        style: Determines the style of the outline such as solid, dotted, or dashed.
+        color: Sets the outline color. */
+
+        /* QUESTION:- Differences between Outlines and Borders: */
+        /* ANS:-While both can visually appear similar, outlines differ from borders in a few ways: */
+        /* Position: Outlines don't take up space; they're drawn around the element, outside of any border. */
+        /* /* Offset: Using the outline-offset property, you can set the space between an outline and the edge or border of an element. */
+        
+        /* Width: Borders can have varying widths on different sides, outlines have a uniform width. */
+
+        /* Rounded Corners: Borders can have rounded corners using border-radius, while outline canot get round corners directly they foolow the same style of borders agar border round hua to outline bhi round ho jayenga but outline khud se independently round nahi ho sakta hai. */
+
+        /* aap border ki duri nahi bda sakta like outline offset se aap outline ko kar sakta ho */
+
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        I am a box
+    </div>
+
+    <p class="text-element">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, atque. Modi voluptatibus necessitatibus
+        architecto quidem sit maiores, ad nesciunt et odit esse. Possimus, ipsam et molestiae eius quae nisi quisquam
+        maiores fugiat aut fuga!
+    </p>
+
+</body>
+
+</html>

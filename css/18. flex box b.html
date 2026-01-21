@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex container properties</title>
+    <style>
+        .container{
+            border: 2px solid blueviolet;
+            display: flex;
+        }
+
+        /* NOTE:- by default display flex ka use karna sa jo containers honga wo left to right allign ho jayenga.(i.e means ki jo flex direction hogi wo left to right hogi.) */
+
+        /* display flex means ki aap flexbox ki properties ko use karne ja raha ho (When you write display: flex you are telling the browser to Make this element a flex container so I can use all the flexbox properties on its children.) */
+
+        .items{
+        height: 12px;
+        width: 12px;
+        border: 2px solid black;
+        margin: 4px;
+        background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+        </div>
+    </main>
+    
+</body>
+</html>

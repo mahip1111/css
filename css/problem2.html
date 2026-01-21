@@ -1,0 +1,84 @@
+<!-- Thoda aur samjo ise code ki chizon ko -->
+
+<!-- Q:- Create a multicolor website which can change color using CSS Variables-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS MultiColor Website</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+        /* To import the poppins */
+    </style>
+    <style>
+
+        /* :root{
+            --primary-color: #061872cc;
+            --text-color: white;
+            --secondary-color: #6ea5fccc;
+        } */
+
+        /* css variables ko use karne ka ye fayada hoga ki jab apko site par koi change karne hai jyada jagha colors ko tabh aap variables ki madad se kar skate ho jaise ki abh yahan par apke pas option hai ki dono ma se koi bhi root use karke aap instantly puri sute ke color change kar sakte ho instead of chinging it one by one. */
+
+          :root{
+            --primary-color: #5cb1e3cc;
+            --text-color: rgb(37, 5, 5);
+            --secondary-color: #499a2dcc;
+        }
+        
+        body{
+            background-color: var(--secondary-color);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            background-color: var(--primary-color);
+            padding: 12px 0;
+        }
+
+        ul li{
+            list-style: none;
+            display: inline;
+            padding: 23px;
+            font-weight: bolder;
+            
+        }
+
+        ul li a{
+            color: var(--text-color);
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Services</a></li>
+                <li><a href="/">Contact Us</a></li>
+            </ul>
+            <!-- This is the beautiful concept isko run karo and dekho ki hya ho raha hai and then you will be happy to see  -->
+            <!-- href="/" use karne se aap jab click karoge on the home or anyone of this then apko wo ise file ke folder ki sari files show karega and aap unko click kar ke khol sakte ho  -->
+             <!-- basically href="/" will take you to the root of the current domain -->
+
+            <!-- href Value	          Meaning
+            /             	Root of the current domain
+            ./          	Current folder (relative path)
+            ../	            Parent folder (go up one level)
+            page.html	    File in the same folder
+            https://...	    Absolute URL (external website) -->
+            
+        </nav>
+    </header>
+</body>
+
+</html>

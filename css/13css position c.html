@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .box{
+            margin: 3px;
+            padding: 4px;
+            height: 40px;
+            width: 800px;
+            border: 2px solid maroon;
+        }
+
+        .box1{
+            position: relative;
+            background-color: greenyellow;
+            z-index: 1;
+        }
+        
+        .box2{
+            position: relative;
+            background-color: violet;
+            top: -19px;
+            left: 30px;
+        }
+        
+        .box3{
+            position: relative;
+            background-color: rgb(93, 9, 227);
+            top: -70px;
+        }
+
+        /* This will also come below the 1st box but come above the 2nd box bcz both are auto and when tie happen in this case then jo badh ma ata hai body ke andhar wo above ata hai. */
+
+        .box4{
+            background-color: hotpink;
+        }
+
+        /* agr aap box4 ko bhi browser ma jake select krne ka badh elemnet.style ma position relative dalne ke badh top dalna ke badh lga upar niche karoge then you will see that ki box4 will come below the box1 but come above the box2 and box3. */
+
+    </style>
+</head>
+<body>
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+</body>
+</html>
+
+<!-- By default position reltaive ka z index auto hota hai. -->
+
+<!-- TO REMEBER:- z-inex is always an integer value -->
+
+<!-- auto का मतलब है डिफ़ॉल्ट ऑर्डर से चलेगा → यानी HTML में जो ऊपर लिखा है वो ऊपर दिखेगा, लेकिन अगर सामने वाले का z-index 1 ya 1 se jyada दिया गया है तो वो ऊपर आ जाएगा। -->
+
+<!-- जब मैंने z-index: 0 लगाया Box2 पर:
+Box1 → z-index: 1
+Box2 → z-index: 0
+👉 अब दोनों का z-index नंबर से सेट हो गया है।
+लेकिन 1 > 0, इसलिए Box1 अब भी Box2 के ऊपर ही दिखेगा। -->
+
+<!-- असली फर्क:
+auto = कोई नया लेयर (stacking context) नहीं बनाता।
+0 या कोई नंबर = नया लेयर बना देता है, और उसकी पोज़िशन उसी नंबर से तय होती है। -->

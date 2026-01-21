@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal,Inline,External Css</title>
+    <link rel="stylesheet" href="sk.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EXAMPLE OF Internal CSS -->
+    <style>
+        p,
+        div {
+            background-color: rgb(236, 178, 178);
+            color: rgb(95, 95, 3);
+        }
+    </style>
+    <!-- Isse kya hoga ki jitna bhi <p> and <div> honga un saro ka style same upar likha ha waisa ho jayega -->
+
+</head>
+
+<body>
+
+    <h2>There are three ways to add CSS to HTML</h2>
+    <!-- Example of External CSS -->
+    <!-- In this case aap ek alg se sheet par apne css likhta ho and at the end use apni html file ke sath link kar deta ho by link tag -->
+
+    <div>
+        <ol>
+            <li>Inline CSS</li>
+            <li>Internal CSS</li>
+            <li>External CSS</li>
+        </ol>
+    </div>
+
+    <!-- EXAMPLE OF Inline CSS is  -->
+    <h1 style="color: yellow;background-color: red;">Example of Inline CSS</h1>
+    <!-- In this case aap particular tag ka andar hi style attribute ka use karke usme css apply kar deta ho -->
+    <!-- NOTE:- Inline css is prefered over external and internal css when they are used simultaneously  -->
+
+    <!-- EXAMPLE OF Internal CSS is ki aap upar head tag ke andar hi style attribute ka use karke selectors and declerations dal doh -->
+
+    <p>Hello this is para </p>
+
+    <div>This is div tag</div>
+
+    <!-- QUESTION:- When to use Inline, Internal, External Css in your HTML file -->
+
+    <!-- ANS:- We genrally avoid to use Inline css because apko bar bar sabka color change karna padega.
+    Internal CSS aap likh sakta jab project chota ho
+    But generally it is recommended to use External CSS because isko aap kabhi bhi link and unlink kar sakta ho. Also aap particular project ma aga doh banda ho then in that case ek banda apka CSS style dekh sakta ha and ek banda html file par kaam kar sakta hai -->
+
+</body>
+
+</html>
+
+<!-- NOTE:- sOME SHORTTRICKS OF CSS ARE:- 
+div.container likhna ka badh enter dabaoge toh kya hoga ki div tag ke sath sath uska andhar container name ka class bhi ban jayega. 
+if you do (div.items*5) then in this case div with 5 items class ka 5 tags ban jayenga.  -->

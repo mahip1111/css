@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex item properties</title>
+    <style>
+        .container{
+            border: 2px solid blueviolet;
+            display: flex;
+            height: 40vh;
+            justify-content: center;
+            align-items: center ;
+            align-content: center;
+            flex-flow: row wrap ;
+            gap: 8px;}
+
+        .items{
+        height: 40px;
+        width: 40px;
+        border: 2px solid black;
+        background-color: gray;
+        }
+
+        .item1{
+            order: 1;
+            /* order:- Changes the order of items without changing HTML. */
+        }
+
+        .item2{
+            order: 2;
+        }
+        /* by default order 0 hota hai. Therefore name wala box last ma ayega and hello wala box second last ma ayega. */
+        /* jab order tie ho jata hai then jo upar hota hai main tag ka andher jo woh pehla ata hai. */
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="items">ram</div>
+            <div class="items">hi</div>
+            <div class="items item1">hello</div>
+            <div class="items">my</div>
+            <div class="items item2">name</div>
+            <div class="items">sham</div>
+           
+        </div>
+    </main>
+    
+</body>
+</html>

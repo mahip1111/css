@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex container properties</title>
+    <style>
+        .container{
+            border: 2px solid blueviolet;
+            display: flex;
+            height: 30vh;
+            justify-content: center;
+        }
+        /* justify-content: center:- (Main Axis Alignment) 
+        Aligns items horizontally (if flex along row) or vertically (if flex along column).*/
+
+        /* Options in justify-content:
+        flex-start → items packed at start.
+        flex-end → items packed at end.
+        center → items centered.
+        space-between → equal space between items.
+        space-around → equal space around items.
+        space-evenly → equal spacing between and around items. */
+
+        /* space-between → |A---B---C| (edges stick to container)
+        space-around → |-A--B--C-| (edges have half gap)
+        space-evenly → |--A---B---C--| (edges have same gap as inner gaps) */
+
+
+        .items{
+        height: 12px;
+        width: 12px;
+        border: 2px solid black;
+        margin: 4px;
+        background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+        </div>
+    </main>
+    
+</body>
+</html>

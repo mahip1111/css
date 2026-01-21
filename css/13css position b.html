@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        .box{
+            margin: 5px;
+            padding: 6px;
+            border: 3px solid black;
+            height: 10vw;
+            width: 80vw;
+            top: 40px;
+            left: 56px;
+            }
+
+            /* You know ki by default position is static toh jo apna ye top and left use kiya hai wo sirf wahi par lganga jahan par apna position relative ye kuch similar use lita hoga. */
+
+            /* If you want to use z index then apko koi position deni hogi instead of the position static. */
+        
+        .box1{
+            background-color: yellowgreen;
+        }
+
+        .box2{
+            background-color: burlywood;
+            position: relative;
+        }
+
+        /* Since apna box2 ma position relative lgaya hai therfore its z-index is auto and thus sirf ise ka pas z index hai therefore jab isko select karke inspect karoge browser ma then in that case upar niche karte samay ye box2 har box ke upar hi show hoga apko.  */
+
+        .box3{
+            background: pink;
+        }
+
+        .box4{
+            background-color: sienna;
+        }
+
+
+     </style>
+</head>
+<body>
+
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+    
+</body>
+</html>
