@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+
+    <style>
+        /* =========================
+           Element Selector
+           ========================= */
+        span {
+            color: rgb(13, 129, 91);
+        }
+        /* Iska matlab: page me jitne bhi <span> elements honge,
+           un sab par ye color apply ho jayega */
+
+        /* =========================
+           Class Selector
+           ========================= */
+        .red {
+            background-color: red;
+        }
+        /* Jis bhi element ke paas class="red" hogi,
+           us element par ye background color apply hoga */
+
+        /* =========================
+           ID Selector
+           ========================= */
+        #green {
+            background-color: green;
+        }
+        /* Sirf wahi element jiska id="green" hoga,
+           usi par ye style apply hogi */
+
+        /* =========================
+           Child Selector
+           ========================= */
+        div > p {
+            color: rgb(152, 152, 199);
+            background-color: brown;
+        }
+        /* Sirf wahi <p> tag target hoga jo
+           directly <div> ka child ho */
+
+        /* =========================
+           Descendant Selector
+           ========================= */
+        div p {
+            color: rgb(233, 233, 244);
+            background-color: rgb(20, 2, 2);
+        }
+        /* <div> ke andar kahin bhi agar <p> tag present hai
+           (child, child ka child, uska bhi child, etc.)
+           toh us par ye style apply hogi */
+
+        /* NOTE:
+           Agar <p> tag kisi aur tag ke andar ho
+           lekin wo tag <div> ke andar ho,
+           tab bhi (div p) selector ka effect aayega.
+           Ye kaam (div > p) selector nahi kar sakta */
+
+        /* NOTE:
+           (div p) aur (div > p) dono
+           class selector se zyada powerful hote hain
+           kyunki inki specificity zyada hoti hai */
+
+        /* NOTE:
+           CSS me agar dono selectors same element ko target kar rahe hain,
+           toh jo selector baad me likha hota hai
+           wahi final style apply karta hai (cascade rule) */
+
+        /* =========================
+           Universal Selector
+           ========================= */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        /* Ye selector page ke sabhi elements par
+           margin aur padding zero kar deta hai */
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <p>I am first</p>
+        <p>I am second</p>
+    </main>
+
+    <div class="red">
+        <p>this is maheep</p>
+        <p>this is paarth</p>
+    </div>
+
+    <div class="red">I am a div</div>
+
+    <div>
+        <article>
+            <p>I am a para inside div</p>
+        </article>
+    </div>
+    <!-- Yahan <p> direct child nahi hai <div> ka,
+         balki <article> ke andar hai.
+         Isliye yahan Descendant Selector apply hoga -->
+
+    <div id="green">I am another div</div>
+
+    <div><span>hello how are you</span></div>
+    <div><span>how are you</span></div>
+
+    <article>
+        <p>kya hal bhai ke</p>
+        <p>badhiya bhai</p>
+    </article>
+    <!-- Ye <p> tags kisi <div> ke andar nahi hain,
+         isliye yahan na Child selector
+         na Descendant selector apply hoga -->
+
+</body>
+</html>
